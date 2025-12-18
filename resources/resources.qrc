@@ -1,0 +1,12 @@
+<RCC>
+  <qresource prefix="/">
+    <file>FireA.png</file>
+    <file>Panic.png</file>
+    <file>Hero.png</file>
+    <file>Smoke.png</file>
+    <file>GunFire.png</file>
+    <file>CeilingPopper.png</file>
+    <file>DeadBody.png</file>
+    <file>Helper.png</file>
+  </qresource>
+</RCC>
